@@ -1,0 +1,1 @@
+alert icmp any any -> any any (itype:8; msg:"LAB ICMP Echo Request detected"; sid:1000001; rev:2;)
